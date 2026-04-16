@@ -1,0 +1,69 @@
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap');
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  background: #060B14;
+  color: #E8EDF5;
+  font-family: 'Syne', sans-serif;
+  min-height: 100vh;
+}
+
+::-webkit-scrollbar {
+  width: 4px;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(168, 255, 62, 0.25);
+  border-radius: 2px;
+}
+
+.opt-btn {
+  transition: background 0.15s, border-color 0.15s, transform 0.15s !important;
+}
+.opt-btn:hover {
+  background: rgba(168, 255, 62, 0.07) !important;
+  border-color: rgba(168, 255, 62, 0.35) !important;
+  transform: translateX(3px);
+}
+
+.ghost-btn {
+  transition: background 0.15s !important;
+}
+.ghost-btn:hover {
+  background: rgba(255, 255, 255, 0.06) !important;
+}
+
+.cta-green {
+  transition: opacity 0.15s, transform 0.15s !important;
+}
+.cta-green:hover {
+  opacity: 0.88 !important;
+  transform: translateY(-1px) !important;
+}
+
+.cta-tool {
+  transition: opacity 0.15s, transform 0.15s !important;
+}
+.cta-tool:hover {
+  opacity: 0.75 !important;
+  transform: translateY(-1px) !important;
+}
+
+.tab-pill {
+  transition: all 0.15s !important;
+}
+
+.card-toggle {
+  transition: background 0.15s !important;
+}
+.card-toggle:hover {
+  filter: brightness(1.05);
+}
